@@ -16,6 +16,12 @@
     "TURBO_UPLOAD_URL": "https://upload.ardrive.io/v1/tx",
     "ARWEAVE_MODE": "testnet-mock"
   },
+  "r2_buckets": [
+    {
+      "binding": "MEDIA_STAGING",
+      "bucket_name": "saturn-media-staging"
+    }
+  ],
   "d1_databases": [
     {
       "binding": "SATURN_CACHE",
