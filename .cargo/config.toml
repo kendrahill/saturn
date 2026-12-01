@@ -1,0 +1,4 @@
+[target.x86_64-pc-windows-gnu]
+# Prevent MinGW ld from re-exporting all 80k+ soroban-env-host symbols into Windows PE DLL
+# export tables (which cap at 65,535 ordinals) when running `cargo test --workspace`.
+rustflags = ["-C", "link-arg=-Wl,--exclude-libs,ALL"]

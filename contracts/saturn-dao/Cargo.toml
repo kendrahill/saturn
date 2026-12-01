@@ -1,0 +1,23 @@
+[package]
+name = "saturn-dao"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+soroban-sdk = { workspace = true }
+saturn-math = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+saturn-governance = { path = "../governance" }
+saturn-staking-pool = { path = "../staking-pool" }
+saturn-token = { path = "../saturn-token" }
+saturn-black-hole = { path = "../black-hole" }
+saturn-amm = { path = "../saturn-amm" }
+saturn-fee-router = { path = "../fee-router" }
+saturn-token-locker = { path = "../token-locker" }
+saturn-launchpad-factory = { path = "../launchpad-factory", features = ["testutils"] }

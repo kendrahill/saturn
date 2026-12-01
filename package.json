@@ -1,0 +1,23 @@
+{
+  "name": "saturn-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.6.0",
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
+  },
+  "scripts": {
+    "contracts:test": "cargo test --workspace --lib --tests --features saturn-launchpad-factory/testutils",
+    "contracts:build": "cargo build --target wasm32v1-none --release --workspace --exclude saturn-math",
+    "deploy:testnet": "node --experimental-strip-types scripts/deploy-testnet.ts",
+    "dev": "pnpm --filter @saturn/web dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "devDependencies": {
+    "@stellar/stellar-sdk": "^17.4.0"
+  }
+}

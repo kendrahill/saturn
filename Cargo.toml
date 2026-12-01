@@ -1,0 +1,38 @@
+[workspace]
+resolver = "2"
+members = [
+    "contracts/saturn-math",
+    "contracts/governance",
+    "contracts/black-hole",
+    "contracts/token-locker",
+    "contracts/fee-router",
+    "contracts/saturn-token",
+    "contracts/saturn-amm",
+    "contracts/staking-pool",
+    "contracts/launchpad-factory",
+    "contracts/xlm-registry",
+    "contracts/saturn-dao",
+    "contracts/airdrop-hub",
+    "contracts/nft-factory",
+    "contracts/marketplace",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/kendrahill/saturn"
+
+[workspace.dependencies]
+soroban-sdk = "25.3.2"
+saturn-math = { path = "contracts/saturn-math" }
+
+[profile.release]
+opt-level = "z"
+overflow-checks = true
+debug = 0
+strip = "symbols"
+debug-assertions = false
+panic = "abort"
+codegen-units = 1
+lto = true

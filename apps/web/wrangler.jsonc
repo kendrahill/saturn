@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "saturn-web",
+  "pages_build_output_dir": "dist",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "STELLAR_NETWORK": "testnet",
+    "SOROBAN_RPC_URL": "https://soroban-testnet.stellar.org",
+    "HORIZON_URL": "https://horizon-testnet.stellar.org",
+    "GOVERNANCE_CONTRACT_ID": "CCVHEYRX4UAZ7IWRUT46NGPS3CRQKIEO2DGSICN7WY4FIDS737WMNSPF",
+    "LAUNCHPAD_FACTORY_ID": "CACNFBZCDM7YOIOBULJUUTPKHPYNOWUNJGTYLAKWIBGPERZYPA3BWLEV",
+    "NFT_FACTORY_ID": "CCJOXF3XIY2JW6PC2LTHHEYJXIFLP2L7M5AOBG2OWDTKKUOPK46ZAMT5",
+    "FEE_ROUTER_ID": "CAIXDXUEIS3XHXYRO5JWZDXZDHCZZLKCX4VKVXGK27NCKPKUNJR5OVUB",
+    "G_COLLECTOR_ADDRESS": "GAEKEAT53UTVWVUK7QJZR4CMQGN4D3D2G7TFTN34XRI5QJPJC6V4ATPB",
+    "TURBO_UPLOAD_URL": "https://upload.ardrive.io/v1/tx",
+    "ARWEAVE_MODE": "testnet-mock"
+  },
+  "d1_databases": [
+    {
+      "binding": "SATURN_CACHE",
+      "database_name": "saturn-read-cache",
+      "database_id": "d08d5842-6d83-4a0e-9d89-505314f78601"
+    }
+  ]
+}

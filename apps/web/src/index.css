@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --saturn-void: #06080d;
+  --saturn-surface: #0b0f17;
+  --saturn-green: #00d4a8;
+  --saturn-green-dim: rgba(0, 212, 168, 0.14);
+  --saturn-border: rgba(255, 255, 255, 0.08);
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--saturn-void);
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.font-display {
+  font-family: "Space Grotesk", "Inter", sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.glass-card {
+  background: linear-gradient(180deg, rgba(15, 21, 33, 0.82) 0%, rgba(11, 15, 23, 0.88) 100%);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card-hover {
+  transition: border-color 180ms ease, transform 180ms ease, box-shadow 180ms ease;
+}
+
+.glass-card-hover:hover {
+  border-color: rgba(0, 212, 168, 0.35);
+  box-shadow: 0 0 24px rgba(0, 212, 168, 0.08);
+}
+
+.saturn-cta {
+  background-color: #00d4a8;
+  color: #04110d;
+  font-weight: 600;
+  transition: filter 150ms ease, transform 120ms ease, box-shadow 150ms ease;
+}
+
+.saturn-cta:hover:not(:disabled) {
+  filter: brightness(1.08);
+  box-shadow: 0 0 22px rgba(0, 212, 168, 0.32);
+}
+
+.saturn-cta:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.saturn-cta:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Custom subtle dark scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #06080d;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 212, 168, 0.45);
+}

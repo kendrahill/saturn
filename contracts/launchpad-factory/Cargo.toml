@@ -1,0 +1,26 @@
+[package]
+name = "saturn-launchpad-factory"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[features]
+default = []
+testutils = []
+
+[dependencies]
+soroban-sdk = { workspace = true }
+saturn-math = { workspace = true }
+
+[dev-dependencies]
+soroban-sdk = { workspace = true, features = ["testutils"] }
+saturn-governance = { path = "../governance" }
+saturn-black-hole = { path = "../black-hole" }
+saturn-token-locker = { path = "../token-locker" }
+saturn-fee-router = { path = "../fee-router" }
+saturn-token = { path = "../saturn-token" }
+saturn-amm = { path = "../saturn-amm" }
+saturn-staking-pool = { path = "../staking-pool" }
